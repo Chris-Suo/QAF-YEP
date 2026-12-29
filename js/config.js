@@ -22,7 +22,7 @@ window.SITE_CONFIG = {
   collection: "messages",
 
   // 手機留言頁的完整網址。留空時自動使用同一個網站的 message.html。
-  messageUrl: "",
+  messageUrl: "https://chris-suo.github.io/QAF-YEP/message.html",
 
   // 手機留言頁的姓名選單，照這裡的順序顯示。每個姓名（含職稱）不能超過 maxName 個字。
   names: [

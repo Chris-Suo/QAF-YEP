@@ -140,7 +140,7 @@ window.PAGES = (() => {
 
     video(el, p) {
       if (!p.src) {
-        el.innerHTML = `<div class="video"><h1 class="gold">${esc(p.title)}</h1><p>影片播放位置，提供影片後放入</p></div>`;
+        el.innerHTML = `<div class="video"><h1 class="gold">${esc(p.title)}</h1></div>`;
         return;
       }
       el.innerHTML = `<div class="video"><video src="${esc(p.src)}" playsinline></video></div>`;
